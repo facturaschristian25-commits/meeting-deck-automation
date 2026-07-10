@@ -1,0 +1,17 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Generated output (keep the committed sample under output/sample/)
+output/*
+!output/sample/
+!output/sample/**
+
+# OS
+.DS_Store
+Thumbs.db

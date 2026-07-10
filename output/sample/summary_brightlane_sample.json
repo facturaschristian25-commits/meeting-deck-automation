@@ -1,0 +1,66 @@
+{
+  "meeting_title": "BrightLane Retail — AI Automation Discovery Call",
+  "meeting_date": "TBD",
+  "participants": [
+    "Sarah Kim (CEO)",
+    "Marcus Lee (Director of Operations)",
+    "Tina Patel (Ecommerce & CX Manager)",
+    "Alex Rivera (AI Consultant)"
+  ],
+  "executive_summary": "BrightLane Retail (14 stores + ecommerce) wants a practical, low-cost AI workflow, starting with weekly leadership/ops meetings. Marcus spends 15-20 hours/month manually assembling reports from Shopify, Lightspeed POS, and store notes; Tina's team handles 1,500-2,000 repetitive support messages/month. Phase one should transcribe meetings and generate an executive summary, objectives, grounded action items, and an editable deck/email, with mandatory human approval before distribution. The company values cost control (<$1,500/mo), explainability, and maintainability over sophistication.",
+  "objectives": [
+    {
+      "title": "Automate weekly leadership reporting",
+      "detail": "Replace 25-30 hours/month of manual report assembly with a workflow that synthesizes and prioritizes, not just summarizes."
+    },
+    {
+      "title": "Meeting intelligence with grounded outputs",
+      "detail": "Transcribe recurring meetings and extract decisions, objectives, and action items with traceable evidence and confidence notes."
+    },
+    {
+      "title": "Keep humans in the loop and control cost",
+      "detail": "Mandatory human approval before anything goes out; stay within a <$1,500/month software budget for phase one."
+    }
+  ],
+  "action_items": [
+    {
+      "action": "Stand up a Google Drive intake folder for recordings + optional notes/reports",
+      "owner": "Marcus Lee",
+      "due": "Before Q4 holiday planning (~3 months)"
+    },
+    {
+      "action": "Build phase-one POC on 3 historical leadership-meeting recordings and evaluate quality, cost, and human-in-the-loop points",
+      "owner": "Alex Rivera",
+      "due": "TBD"
+    },
+    {
+      "action": "Produce a directional cost estimate with a lightweight and a more scalable option to compare",
+      "owner": "Alex Rivera",
+      "due": "Follow-up"
+    }
+  ],
+  "next_steps": [
+    "Alex to send simple architecture, rough monthly costs, and POC recommendation.",
+    "Turn on meeting recording consistently for weekly leadership/ops calls.",
+    "Confirm approval workflow (Sarah/Marcus sign-off before distribution).",
+    "Document phase-two scope for customer-support triage to build the internal case."
+  ],
+  "risks_flags": [
+    {
+      "flag": "Inconsistent inputs / adoption",
+      "evidence": "Managers use mixed formats (Google Form, email, Slack) and recordings aren't always on.",
+      "confidence": "high"
+    },
+    {
+      "flag": "Hallucination / ungrounded recommendations",
+      "evidence": "Sarah: wants prioritization 'and ideally, not hallucinated nonsense'; asked for traceable outputs.",
+      "confidence": "med"
+    },
+    {
+      "flag": "Recurring stock-out / low-stock signal (rule-based)",
+      "evidence": "'out of stock'-type phrasing appeared 5 times in the transcript.",
+      "confidence": "med"
+    }
+  ],
+  "provenance_notes": "Meeting date not stated in transcript; owners/dues inferred from discussion and may need confirmation."
+}
