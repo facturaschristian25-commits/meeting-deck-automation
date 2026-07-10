@@ -15,6 +15,7 @@ take-home, using the BrightLane Retail discovery-call transcript.
 | 3 | Functional build (POC) | [`src/`](src/) + sample run in [`output/sample/`](output/sample/) |
 | 4 | Docs — client (non-technical) | [`docs/03_client_guide.md`](docs/03_client_guide.md) |
 | 4 | Docs — team (technical) | [`docs/04_technical_guide.md`](docs/04_technical_guide.md) |
+| — | POC video (~2–3 min) | [Loom walkthrough](https://www.loom.com/share/225b8d90cfd24dc8a6d484492d54f935) |
 | — | Video walkthrough script | [`VIDEO_SCRIPT.md`](VIDEO_SCRIPT.md) |
 
 ## Quick start
